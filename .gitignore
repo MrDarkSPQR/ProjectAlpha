@@ -1,0 +1,11 @@
+node_modules/
+
+# Ігноруємо системні файли
+.DS_Store
+Thumbs.db
+
+# Ігноруємо папки збірки
+dist/
+build/
+
+.env
